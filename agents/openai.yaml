@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excalidraw Code Diagram"
+  short_description: "Turn code into Excalidraw architecture diagrams"
+  default_prompt: "Use $excalidraw-skill to analyze this codebase and generate an Excalidraw diagram I can import."
